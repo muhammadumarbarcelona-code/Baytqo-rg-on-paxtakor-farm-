@@ -1,0 +1,1 @@
+# Baytqo-rg-on-paxtakor-farm-
